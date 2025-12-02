@@ -126,5 +126,5 @@ This Power BI report provides insights into:
 
 ## 📝 License
 
-**All rights reserved to _shital.behre@outlook.com_.**  
+**All rights reserved to _shital.behere@outlook.com_.**  
 Unauthorized copying, redistribution, or commercial use of this project or its contents is strictly prohibited without explicit permission from the owner.
